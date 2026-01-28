@@ -1,229 +1,201 @@
 # PondCritters - Improvement Roadmap
 
-This document outlines actionable improvements and tasks for building out the PondCritters project. Items are organized by priority and category.
+This document outlines actionable improvements for the PondCritters educational website about pond dipping and invertebrate identification.
 
 ---
 
-## Phase 1: Project Foundation
+## Phase 1: Content Completeness
 
-### Documentation
-- [ ] Expand README.md with project description, vision, and goals
-- [ ] Add installation instructions to README
-- [ ] Add usage guide to README
-- [ ] Create CONTRIBUTING.md with contribution guidelines
-- [ ] Add LICENSE file (choose appropriate open-source license)
-- [ ] Create docs/ directory for detailed documentation
-- [ ] Write architecture decision record (ADR) for technology choices
+### Missing Invertebrate Groups
+The site notes "Not all groups are covered yet." Consider adding:
 
-### Development Infrastructure
-- [ ] Choose technology stack (e.g., JavaScript/TypeScript, Python, Rust, etc.)
-- [ ] Initialize package manager (package.json, requirements.txt, Cargo.toml, etc.)
-- [ ] Create .gitignore file with appropriate patterns for chosen stack
-- [ ] Set up linter configuration (ESLint, Pylint, Clippy, etc.)
-- [ ] Set up code formatter (Prettier, Black, rustfmt, etc.)
-- [ ] Create .editorconfig for consistent editor settings
-- [ ] Add pre-commit hooks for code quality
+- [ ] Hydra (Cnidaria) - common in ponds, fascinating predators
+- [ ] Freshwater sponges (Porifera)
+- [ ] Nematodes / roundworms
+- [ ] Alderfly larvae (Megaloptera)
+- [ ] Stonefly nymphs (Plecoptera) - if covering streams too
+- [ ] Water scorpions (Nepidae) - missing from Hemiptera section
+- [ ] Saucer bugs (Naucoridae)
+- [ ] Water measurers (Hydrometridae)
+- [ ] Water crickets (Veliidae)
+- [ ] Crawling water beetles (Haliplidae)
+- [ ] Riffle beetles (Elmidae)
+- [ ] Copepods (Crustacea) - often found with water fleas
+- [ ] Ostracods / seed shrimp (Crustacea)
+- [ ] Freshwater bryozoans
+- [ ] Fish lice (Argulus)
 
-### Project Structure
-- [ ] Create src/ directory for source code
-- [ ] Create tests/ directory for test files
-- [ ] Create assets/ directory for game assets (images, sounds, etc.)
-- [ ] Create config/ directory for configuration files
-- [ ] Set up build/dist directory structure
-
----
-
-## Phase 2: Core Implementation
-
-### Game Engine / Core Logic
-- [ ] Define core game loop architecture
-- [ ] Implement main entry point (main.ts/js/py)
-- [ ] Create game state management system
-- [ ] Implement time/tick system for simulation
-- [ ] Add event system for game events
-
-### Pond World
-- [ ] Design pond environment data model
-- [ ] Implement pond rendering/display
-- [ ] Add water simulation or visual effects
-- [ ] Create boundary system for pond edges
-- [ ] Implement day/night cycle (optional)
-- [ ] Add weather effects (optional)
-
-### Critters
-- [ ] Design base Critter class/interface
-- [ ] Implement critter spawning system
-- [ ] Add critter movement/pathfinding
-- [ ] Implement critter lifecycle (birth, growth, death)
-- [ ] Create different critter types (fish, frogs, insects, etc.)
-- [ ] Add critter behaviors (eating, swimming, resting)
-- [ ] Implement critter interactions (predator/prey, mating)
-- [ ] Add critter stats (hunger, energy, health)
-
-### Food / Resources
-- [ ] Implement food/resource system
-- [ ] Add algae/plants that grow over time
-- [ ] Create food chain mechanics
-- [ ] Implement resource spawning logic
+### Content Enhancements
+- [ ] Add native freshwater shrimp (Gammarus) alongside the introduced Crangonyx
+- [ ] Add more leech species/varieties
+- [ ] Expand snail section with common species (Lymnaea, Planorbis, etc.)
+- [ ] Add information about invasive species to watch for
+- [ ] Include egg masses and how to identify them
+- [ ] Add larval vs adult comparison images for insects
 
 ---
 
-## Phase 3: User Interface
+## Phase 2: Educational Features
 
-### Display
-- [ ] Choose rendering approach (Canvas, WebGL, terminal, etc.)
-- [ ] Implement main game viewport
-- [ ] Add zoom and pan controls
-- [ ] Create minimap (if applicable)
-- [ ] Implement responsive design for different screen sizes
+### Identification Aids
+- [ ] Create printable ID cards/sheets (PDF downloads)
+- [ ] Add dichotomous identification key (interactive or static)
+- [ ] Add size reference chart with scale bars
+- [ ] Create "quick ID" summary table for each group
+- [ ] Add distinguishing features checklist for similar species
 
-### Controls
-- [ ] Add mouse/touch interaction for selecting critters
-- [ ] Implement keyboard shortcuts
-- [ ] Create pause/play controls
-- [ ] Add speed controls (1x, 2x, etc.)
-- [ ] Implement save/load game state
+### Learning Resources
+- [ ] Add glossary of technical terms (spiracles, prolegs, etc.)
+- [ ] Create beginner vs advanced content paths
+- [ ] Add quiz/self-test feature for identification practice
+- [ ] Include ecological role information (predator, detritivore, etc.)
+- [ ] Add food web diagram showing pond ecosystem relationships
+- [ ] Include lifecycle diagrams for key groups
 
-### UI Components
-- [ ] Create main menu screen
-- [ ] Add settings/options panel
-- [ ] Implement critter info panel (show selected critter stats)
-- [ ] Create population statistics display
-- [ ] Add notification/message system
-
----
-
-## Phase 4: Testing & Quality
-
-### Testing Setup
-- [ ] Choose and configure testing framework (Jest, pytest, etc.)
-- [ ] Set up test coverage reporting
-- [ ] Create test utilities and helpers
-- [ ] Add snapshot testing for UI (if applicable)
-
-### Unit Tests
-- [ ] Write tests for critter behaviors
-- [ ] Write tests for pond mechanics
-- [ ] Write tests for game state management
-- [ ] Write tests for utility functions
-- [ ] Achieve minimum 70% code coverage
-
-### Integration Tests
-- [ ] Test critter spawning and lifecycle
-- [ ] Test save/load functionality
-- [ ] Test game loop performance
-- [ ] Test UI interactions
-
-### End-to-End Tests
-- [ ] Set up E2E testing framework (Playwright, Cypress, etc.)
-- [ ] Create smoke tests for main user flows
-- [ ] Test game start to finish scenarios
+### Seasonal & Habitat Information
+- [ ] Add "when to find" seasonal calendar for different groups
+- [ ] Include habitat preferences (vegetation, mud, open water)
+- [ ] Add regional distribution notes for UK species
+- [ ] Include pollution tolerance indicators (biotic indices)
 
 ---
 
-## Phase 5: DevOps & CI/CD
+## Phase 3: User Experience
 
-### Continuous Integration
-- [ ] Create GitHub Actions workflow for CI
-- [ ] Add automated linting on PR
-- [ ] Add automated tests on PR
-- [ ] Set up build verification
-- [ ] Add dependency vulnerability scanning
+### Navigation Improvements
+- [ ] Add sticky table of contents sidebar
+- [ ] Add "back to top" buttons between sections
+- [ ] Create separate pages for each major group (reduce scroll length)
+- [ ] Add breadcrumb navigation
+- [ ] Implement search functionality
+- [ ] Add previous/next navigation between groups
 
-### Continuous Deployment
-- [ ] Set up staging environment
-- [ ] Configure production deployment
-- [ ] Add deployment previews for PRs
-- [ ] Implement rollback strategy
-
-### Build & Distribution
-- [ ] Create production build script
-- [ ] Set up asset bundling and optimization
-- [ ] Configure code minification
-- [ ] Add source maps for debugging
-- [ ] Create distribution packages (if desktop app)
-
----
-
-## Phase 6: Advanced Features
-
-### Persistence
-- [ ] Implement local storage for game saves
-- [ ] Add export/import save files
-- [ ] Consider cloud save support (optional)
-
-### Audio
-- [ ] Add ambient pond sounds
-- [ ] Implement sound effects for critter actions
-- [ ] Add background music
-- [ ] Create volume controls and mute option
-
-### Advanced Simulation
-- [ ] Add genetics/heredity system for critters
-- [ ] Implement ecosystem balance mechanics
-- [ ] Add seasonal changes
-- [ ] Create achievements/milestones system
-- [ ] Implement statistics tracking over time
-
-### Multiplayer (Optional)
-- [ ] Design multiplayer architecture
-- [ ] Implement real-time sync
-- [ ] Add shared pond feature
-- [ ] Create leaderboards
-
----
-
-## Phase 7: Polish & Release
-
-### Performance Optimization
-- [ ] Profile and optimize rendering
-- [ ] Implement object pooling for critters
-- [ ] Add level-of-detail for large populations
-- [ ] Optimize memory usage
-- [ ] Test on low-end devices
+### Visual Enhancements
+- [ ] Add static images alongside videos (for quick reference)
+- [ ] Create illustrated headers for each section
+- [ ] Add icons for key features (predator, herbivore, etc.)
+- [ ] Improve mobile layout and touch targets
+- [ ] Add image gallery/lightbox for detailed photos
+- [ ] Create infographics for pond dipping technique
 
 ### Accessibility
-- [ ] Add keyboard navigation
-- [ ] Implement screen reader support
-- [ ] Add high contrast mode
-- [ ] Create colorblind-friendly palette option
-- [ ] Add adjustable text sizes
-
-### Localization
-- [ ] Set up i18n framework
-- [ ] Extract all strings to translation files
-- [ ] Add support for multiple languages
-
-### Release Preparation
-- [ ] Create changelog
-- [ ] Write release notes
-- [ ] Prepare promotional materials
-- [ ] Set up analytics (privacy-respecting)
-- [ ] Create landing page or itch.io page
+- [ ] Add alt text to any images added
+- [ ] Ensure sufficient color contrast
+- [ ] Add skip-to-content link
+- [ ] Improve heading hierarchy
+- [ ] Add ARIA labels where needed
+- [ ] Test with screen reader
+- [ ] Add captions/transcripts for videos (or link to YouTube captions)
 
 ---
 
-## Technical Debt & Maintenance
+## Phase 4: Technical Improvements
 
 ### Code Quality
-- [ ] Refactor any duplicated code
-- [ ] Improve type safety throughout codebase
-- [ ] Add JSDoc/docstrings to public APIs
-- [ ] Review and update dependencies regularly
+- [ ] Move inline CSS from index.md to separate stylesheet
+- [ ] Create _layouts/default.html for consistent page structure
+- [ ] Add favicon
+- [ ] Optimize YouTube embed (lazy loading)
+- [ ] Add print stylesheet for clean printing
+- [ ] Minify CSS for production
 
-### Security
-- [ ] Audit for common vulnerabilities
-- [ ] Implement input validation
-- [ ] Secure any API endpoints (if applicable)
-- [ ] Add rate limiting (if applicable)
+### SEO & Metadata
+- [ ] Add meta description
+- [ ] Add Open Graph tags for social sharing
+- [ ] Add structured data (Schema.org) for educational content
+- [ ] Create sitemap.xml
+- [ ] Add canonical URLs
+- [ ] Improve page title structure
+
+### Performance
+- [ ] Implement lazy loading for YouTube embeds
+- [ ] Add loading placeholder for videos
+- [ ] Consider using lite-youtube-embed for faster loads
+- [ ] Test and optimize mobile performance
+
+---
+
+## Phase 5: Engagement & Community
+
+### Interactive Features
+- [ ] Add "report a sighting" or photo submission form
+- [ ] Create community gallery of user-submitted photos
+- [ ] Add comments section for questions
+- [ ] Implement "was this helpful?" feedback buttons
+
+### Social & Sharing
+- [ ] Add social sharing buttons
+- [ ] Create shareable cards for each invertebrate group
+- [ ] Add "cite this page" feature for educational use
+- [ ] Link to social media accounts (if any)
+
+### Resources & Links
+- [ ] Expand external resources section
+- [ ] Add links to recording schemes (e.g., iRecord)
+- [ ] Link to relevant conservation organizations
+- [ ] Add recommended books and field guides
+- [ ] Include equipment buying guide with links
+
+---
+
+## Phase 6: Documentation & Maintenance
+
+### Project Documentation
+- [ ] Add CONTRIBUTING.md with guidelines for contributors
+- [ ] Create LICENSE file (consider CC BY for educational content)
+- [ ] Document how to add new invertebrate entries
+- [ ] Add credits page for all video sources
+- [ ] Create changelog for content updates
+
+### Content Maintenance
+- [ ] Audit all YouTube video links (check for broken/removed)
+- [ ] Review content for accuracy with expert
+- [ ] Update taxonomy if any reclassifications occurred
+- [ ] Add "last updated" dates to sections
+- [ ] Set up link checking automation
+
+---
+
+## Phase 7: Extended Features (Future)
+
+### Multi-language Support
+- [ ] Set up i18n framework in Jekyll
+- [ ] Translate to Welsh (Cymraeg)
+- [ ] Consider other languages based on demand
+
+### Mobile App
+- [ ] Consider Progressive Web App (PWA) for offline use
+- [ ] Add "install to home screen" prompt
+- [ ] Enable offline access to key content
+
+### Advanced Tools
+- [ ] AI-powered photo identification helper
+- [ ] Interactive pond ecosystem simulator
+- [ ] Virtual pond dip experience
+- [ ] Data collection app for citizen science
+
+---
+
+## Quick Wins (Can Do Now)
+
+These improvements require minimal effort:
+
+1. [ ] Add favicon
+2. [ ] Move inline CSS to stylesheet
+3. [ ] Add meta description
+4. [ ] Add "back to top" links
+5. [ ] Add LICENSE file
+6. [ ] Check all video links still work
+7. [ ] Add alt text to YouTube embeds (title attribute)
+8. [ ] Add print styles
 
 ---
 
 ## Notes
 
-- Phases are suggested order but can be adjusted based on priorities
-- Each checkbox represents a discrete, completable task
-- Tasks can be broken down further as implementation begins
-- Review and update this roadmap as the project evolves
+- The site has excellent video content from John Davy-Bowker
+- Current structure is good but could benefit from better navigation
+- Mobile experience could be improved
+- Consider the educational audience (schools, naturalists, citizen scientists)
 
 Last updated: 2026-01-28
